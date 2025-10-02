@@ -1,0 +1,28 @@
+# Query: uniformes
+# ContextLines: 1
+
+6 results - 3 files
+
+app.py:
+   54      "Planes": {
+   55:         "keywords": ["uniforme", "Planes", "vestimenta", "ropa", "presentacion personal"],
+   56          "response": """**Planes Institucionales** 👔👗
+
+  365  • **Derechos y deberes** de los estudiantes
+  366: • **Uniformes** institucionales  
+  367  • **Situaciones disciplinarias** (Tipos I, II, III)
+
+README.md:
+  76  - "¿Cuáles son mis derechos como estudiante?"
+  77: - "¿Qué uniformes debo usar?"
+  78  - "¿Qué es una situación tipo II?"
+
+templates\chatbot.html:
+  526                  </button>
+  527:                 <button class="quick-action" onclick="sendQuickMessage('¿Qué uniformes debo usar?')">
+  528:                     Uniformes
+  529                  </button>
+
+  700  • **Derechos y deberes** de los estudiantes
+  701: • **Uniformes** institucionales  
+  702  • **Situaciones disciplinarias** (Tipos I, II, III)
